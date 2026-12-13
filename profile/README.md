@@ -1,4 +1,4 @@
-# Null
+![Null](./null-banner.png)
 
 Null raccoglie progetti software, a partire dagli strumenti per la produzione audio.
 
