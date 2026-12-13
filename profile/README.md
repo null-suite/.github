@@ -1,4 +1,4 @@
-![Null](./null-banner.png)
+![Null](./null-engine-banner.png)
 
 Null develops software for creative work, starting with tools for desktop audio production.
 
